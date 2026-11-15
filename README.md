@@ -65,6 +65,7 @@ My own products, designed and built by me. Available for clients through White W
 | 🛰️ [**SatQuery AI**](https://github.com/perarasuboopathirajanm/SatQueryAI-frontend) | Smart India Hackathon 2026 prototype: ask questions about satellite images ([backend](https://github.com/perarasuboopathirajanm/SatQueryAI-backend)) | React · Vite · FastAPI |
 | ✦ [**CaptionCraft**](https://github.com/perarasuboopathirajanm/ai-caption-generator) | Upload a photo and get ready-to-post captions and hashtags for Instagram, LinkedIn, X and Facebook ([live demo](https://perarasuboopathirajanm.github.io/ai-caption-generator/)) | JavaScript · Claude Vision |
 | ⛨ [**ShieldKit**](https://github.com/perarasuboopathirajanm/shieldkit) | Browser security toolkit: password audit + breach check, phishing URL analyzer, hash identifier, JWT inspector ([live demo](https://perarasuboopathirajanm.github.io/shieldkit/)) | JavaScript · Web Crypto · HIBP API |
+| 🌐 [**Terranet**](https://github.com/perarasuboopathirajanm/terranet) | Live 3D globe: flights, satellites, earthquakes, weather, alerts and a COSMOS view with real NASA/ESA pictures. Built on God's Eye View (MIT) with my own features ([live demo](https://terranet.terranet-dev.workers.dev)) | JavaScript · CesiumJS · Cloudflare Workers |
 
 ### 🏆 Highlights
 
@@ -106,6 +107,7 @@ My own products, designed and built by me. Available for clients through White W
 ### 📫 Let's connect
 
 <p align="center">
+  <a href="https://perarasuboopathirajanm.github.io/"><img src="https://img.shields.io/badge/Portfolio-0b0d12?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="portfolio" /></a>
   <a href="mailto:perarasuboopathirajan@gmail.com"><img src="https://img.shields.io/badge/Email-0b0d12?style=for-the-badge&logo=gmail&logoColor=22d3ee" alt="email" /></a>
   <a href="https://github.com/perarasuboopathirajanm"><img src="https://img.shields.io/badge/GitHub-0b0d12?style=for-the-badge&logo=github&logoColor=22d3ee" alt="github" /></a>
 </p>
