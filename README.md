@@ -24,7 +24,7 @@
 const perarasu = {
   study:     "B.E. Computer Science (IoT) · Sethu Institute of Technology, India · 2027",
   work:      "Partner · White Whale Digital Marketing & Business Solutions",
-  builds:    ["Client websites", "AI prototypes", "RAG apps", "Computer vision"],
+  builds:    ["Client websites", "Web & mobile apps", "AI prototypes", "RAG apps", "Computer vision"],
   security:  ["Burp Suite", "Nmap", "CRTOM certified", "CCEP certified"],
   learning:  ["Core Python", "React + TypeScript", "Japanese (JLPT N5)"],
   goal:      "A tech career in Japan 🇯🇵"
@@ -34,6 +34,7 @@ const perarasu = {
 ### 🛠️ What I do
 
 - 🌐 **Front-end & web:** I build client websites end to end as a partner at White Whale Digital Marketing & Business Solutions.
+- 📱 **App development:** I develop web and mobile apps, from idea and UI to a working product.
 - 🤖 **AI prototypes:** built with AI-assisted development, including fire safety detection, cleanliness monitoring, RAG Q&A and language translation.
 - 🛡️ **Security & testing:** web app testing with Burp Suite and Nmap · CRTOM & CCEP certified.
 
