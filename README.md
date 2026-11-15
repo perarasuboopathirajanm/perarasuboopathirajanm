@@ -26,7 +26,7 @@ const perarasu = {
   work:      "Partner · White Whale Digital Marketing & Business Solutions",
   builds:    ["Client websites", "AI prototypes", "RAG apps", "Computer vision"],
   security:  ["Burp Suite", "Nmap", "CRTOM certified", "CCEP certified"],
-  learning:  ["Core Python", "React + TypeScript", "Japanese (JLPT N4)"],
+  learning:  ["Core Python", "React + TypeScript", "Japanese (JLPT N5)"],
   goal:      "A tech career in Japan 🇯🇵"
 };
 ```
