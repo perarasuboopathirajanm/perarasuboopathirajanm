@@ -72,6 +72,7 @@ My own products, designed and built by me. Available for clients through White W
 - 🥇 **1st Prize**, 11:11 national-level hackathon (2026)
 - 🥈 **2nd Prize**, MAD AI SDG Ideathon (2024)
 - 🛡️ **CRTOM** & **CCEP** certified
+- 📜 **Getting Started with Rust** (LFEL1002), The Linux Foundation, 2026
 
 ### 📊 GitHub stats
 
